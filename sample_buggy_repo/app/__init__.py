@@ -1,0 +1,2 @@
+"""Sample buggy app package."""
+
